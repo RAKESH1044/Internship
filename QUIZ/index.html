@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../src/style.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h2>Login</h2>
+      <form id="loginForm" novalidate autocomplete="off">
+        <label>Username:</label>
+        <input
+          type="text"
+          id="username"
+          class="Username"
+          placeholder=" Enter Username"
+        />
+        <span id="usernameError" class="error-message"></span>
+
+        <label>Password:</label>
+        <input
+          type="password"
+          id="password"
+          class="Password"
+          placeholder=" Enter Password"
+        />
+        <span id="passwordError" class="error-message"></span>
+        <ul id="passwordChecklist">
+          <li id="lowercase">Must contain a lowercase letter</li>
+          <li id="uppercase">Must contain an uppercase letter</li>
+          <li id="digit">Must contain a number</li>
+          <li id="special">Must contain a special character</li>
+          <li id="length">Must be at least 7 characters</li>
+        </ul>
+
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <script src="./dist/bundle.js"></script>
+  </body>
+</html>

@@ -1,0 +1,199 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  white-space: nowrap;
+  gap: 20px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+  flex-shrink: 0;
+}
+.error-message {
+  color: red;
+  font-size: 0.9em;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.logout {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.logout:hover {
+  background-color: #c82333;
+}
+
+.login-container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="password"],
+button[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+.Questions {
+  background-color: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.Questions h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.option {
+  display: block;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fafafa;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.option:hover {
+  background-color: #f0f0f0;
+  border-color: #ccc;
+}
+
+.option input[type="radio"] {
+  margin-right: 10px;
+}
+
+#startquiz,
+#nextBtn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#startquiz:hover,
+#nextBtn:hover {
+  background-color: #0056b3;
+}
+
+#restartBtn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#restartBtn:hover {
+  background-color: #218838;
+}
+
+.high-score-banner {
+  background-color: #a7baba;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 15px;
+
+  display: none;
+  font-size: 16px;
+  text-align: center;
+  font-size: large;
+  font-weight: 700;
+}
+
+.hg-score {
+  display: block;
+}
+
+#passwordChecklist {
+  display: none;
+  margin-top: 5px;
+  padding-left: 20px;
+  font-size: 0.9rem;
+  list-style-type: disc;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  max-width: 300px;
+}
+
+#passwordChecklist.show {
+  display: block;
+}
+
+#passwordChecklist li {
+  margin-bottom: 4px;
+  color: red;
+  transition: color 0.3s ease;
+}

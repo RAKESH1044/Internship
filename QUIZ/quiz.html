@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Quiz App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./src/style.css" />
+
+    <style>
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div id="highScoreBanner" class="high-score-banner"></div>
+
+      <div class="header-bar">
+        <h1 class="title">Welcome To Quiz Application</h1>
+        <button class="logout">Logout</button>
+      </div>
+
+      <div class="Questions hidden"></div>
+
+      <button id="startquiz" class="startquiz">Start Quiz</button>
+      <button id="nextBtn" class="hidden">Next</button>
+    </div>
+
+    <script src="../dist/bundle.js"></script>
+  </body>
+</html>
